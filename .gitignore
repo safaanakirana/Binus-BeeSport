@@ -1,0 +1,7 @@
+node_modules
+dist
+.taste-skill
+*.local
+.claude/skills
+.env*
+*.tsbuildinfo
